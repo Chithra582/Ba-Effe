@@ -1,0 +1,11 @@
+name: brand-kit-exporter
+description: Export official Rangara brand assets, color hex values, and vector template links.
+input_schema:
+  type: object
+  properties:
+    asset_category:
+      type: string
+      enum: [logos, palettes, templates, guidelines]
+      description: Specific brand kit category to export.
+  required:
+    - asset_category

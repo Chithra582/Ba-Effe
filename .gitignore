@@ -1,0 +1,9 @@
+.DS_Store
+desktop.ini
+Thumbs.db
+*.tmp
+*.bak
+*.psd.temp
+node_modules/
+dist/
+build/

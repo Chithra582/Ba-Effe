@@ -6,6 +6,13 @@
 
 <img src="./assets/banner.jpg" alt="Ba-Effe Banner" width="800" style="border-radius: 15px;"/>
 
+<p align="center">
+  <a href="agent.yaml"><img src="https://img.shields.io/badge/OpenGAP-0.1.0-blue.svg" alt="OpenGAP Spec"></a>
+  <a href="https://app.hidevs.xyz/passport/submit"><img src="https://img.shields.io/badge/GitAgent%20Passport-Ready-green.svg" alt="GitAgent Passport Ready"></a>
+  <a href="agent.yaml"><img src="https://img.shields.io/badge/Category-Education-purple.svg" alt="Category Education"></a>
+  <a href="EXPLAINABILITY.md"><img src="https://img.shields.io/badge/Compliance-FERPA%20%7C%20GDPR-orange.svg" alt="Compliance FERPA | GDPR"></a>
+</p>
+
 <table>
 <tr>
 <td align="center">
@@ -178,6 +185,27 @@ Loving the Rangara spirit? Help us spread the word:
 - 📢 Share it with fellow designers and creatives
 
 Every bit of support helps more people discover Effervescence! 🎨
+
+## 🤖 GitAgent Passport Qualification
+
+This repository is compliant with the **OpenGAP Spec 0.1.0** standard and qualified for the [HiDevs GitAgent Passport](https://app.hidevs.xyz/passport/submit).
+
+### Clearance Checkpoints Summary
+
+| Checkpoint | Status | Focus Area | Artifact |
+| :--- | :--- | :--- | :--- |
+| **Checkpoint 1: Validate** | `PASSED` | Schema, Soul, Skills, Tools | [`agent.yaml`](agent.yaml), [`SOUL.md`](SOUL.md), [`skills/`](skills/), [`tools/`](tools/) |
+| **Checkpoint 2: Explain** | `PASSED` | Decision Logic, Data Usage, Limitations | [`EXPLAINABILITY.md`](EXPLAINABILITY.md) |
+| **Checkpoint 3: Export** | `PASSED` | Interoperability & Tool Schemas | [`tools/`](tools/), [`RULES.md`](RULES.md), [`DUTIES.md`](DUTIES.md) |
+
+### Agent Architecture Overview
+
+- **Identity & Ethics**: [`SOUL.md`](SOUL.md) defines core behavioral traits, vintage creative guidelines, and safety boundaries.
+- **Operational Rules**: [`RULES.md`](RULES.md) establishes absolute constraints on asset integrity and copyright adherence.
+- **Role Duties**: [`DUTIES.md`](DUTIES.md) defines step-by-step responsibilities across triage, asset review, format validation, and release packaging.
+- **Transparent Reasoning**: [`EXPLAINABILITY.md`](EXPLAINABILITY.md) documents step-by-step rationale, data provenance, and clear operational boundaries.
+- **Modular Skills**: Located in [`skills/`](skills/) for aesthetic evaluation, brand compliance, formatting, and typography/palette validation.
+- **Tool Schemas**: Standardized JSON schemas located in [`tools/`](tools/) for validation and packaging automation.
 
 ---
 

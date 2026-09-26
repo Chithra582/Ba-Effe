@@ -1,0 +1,12 @@
+name: palette-validator
+description: Validate submitted color swatches against the official Rangara vintage Bollywood palette.
+input_schema:
+  type: object
+  properties:
+    hex_colors:
+      type: array
+      items:
+        type: string
+      description: Array of hex color codes extracted from the design.
+  required:
+    - hex_colors

@@ -1,0 +1,18 @@
+name: typography-auditor
+description: Audit text readability, contrast ratios, and period-accurate retro font styling.
+input_schema:
+  type: object
+  properties:
+    text_color:
+      type: string
+      description: Hex color code of text element.
+    background_color:
+      type: string
+      description: Hex color code of background behind text.
+    font_category:
+      type: string
+      enum: [display, serif, sans_serif, script]
+      description: Typographic category of font used.
+  required:
+    - text_color
+    - background_color

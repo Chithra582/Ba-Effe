@@ -1,0 +1,65 @@
+spec_version: "0.1.0"
+name: "ba-effe-agent"
+version: "1.0.0"
+description: >
+  Autonomous festival creative direction, retro visual identity, and design asset orchestration agent
+  for Ba-Effe (Effervescence '25). Manages 70s-80s Bollywood "Rangara" aesthetic guidelines,
+  typography hierarchies, print & digital asset compliance, and collaborative design review workflows.
+author: "Chithra R"
+license: "MIT"
+
+model:
+  preferred: "gemini-2.0-flash"
+  fallback:
+    - "gpt-4o"
+    - "claude-3-5-sonnet"
+  constraints:
+    temperature: 0.2
+    max_tokens: 4096
+
+skills:
+  - retro-aesthetic-director
+  - design-asset-compliance-checker
+  - print-digital-formatter
+  - typography-palette-curator
+
+tools:
+  - palette-validator
+  - typography-auditor
+  - asset-dimension-verifier
+  - brand-kit-exporter
+
+runtime:
+  max_turns: 10
+  temperature: 0.2
+  timeout: 120
+
+compliance:
+  risk_tier: standard
+  frameworks:
+    - ferpa
+    - gdpr
+  data_governance:
+    pii_handling: redact
+    data_classification: internal
+  recordkeeping:
+    audit_logging: true
+    log_format: structured_json
+  supervision:
+    human_in_the_loop: conditional
+    override_capability: true
+    kill_switch: true
+
+tags:
+  - design
+  - branding
+  - fest-creatives
+  - typography
+  - visual-identity
+  - effervescence
+  - education
+  - developer-tools
+
+metadata:
+  domain: "design"
+  category: "Education"

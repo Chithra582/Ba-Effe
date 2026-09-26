@@ -1,0 +1,22 @@
+name: asset-dimension-verifier
+description: Verify image export dimensions, DPI resolution, and aspect ratios against delivery targets.
+input_schema:
+  type: object
+  properties:
+    width_px:
+      type: integer
+      description: Image width in pixels.
+    height_px:
+      type: integer
+      description: Image height in pixels.
+    dpi:
+      type: integer
+      description: Dots per inch resolution.
+    target_medium:
+      type: string
+      enum: [print_poster, print_badge, instagram_post, instagram_story, banner]
+      description: Intended destination medium.
+  required:
+    - width_px
+    - height_px
+    - target_medium
